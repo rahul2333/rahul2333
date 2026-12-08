@@ -103,23 +103,6 @@ An enterprise AI reference implementation exploring controlled document access, 
 
 ---
 
-## 🧭 Engineering & Architecture Principles
-
-- **Build for scalability:** Design systems that support growth in data volume, users and workloads.
-- **Prioritise reliability:** Account for failure handling, idempotency, recovery and operational requirements.
-- **Keep data trustworthy:** Use strong data validation, governance and consistent business definitions.
-- **Optimise for maintainability:** Prefer reusable components, simple interfaces and observable workflows.
-- **Balance performance and cost:** Evaluate technology decisions against business requirements and operational constraints.
-- **Combine architecture with engineering:** Ground architectural choices in practical implementation considerations.
-
----
-
-## 🌱 Areas of Interest
-
-Cloud-native platforms • Data Engineering • Data Platform Modernisation • Analytics Engineering • Distributed Systems • Enterprise AI • Developer Productivity
-
----
-
 ## 🤝 Let's Connect
 
 I'm always interested in discussing cloud architecture, data engineering, analytics platforms, enterprise integration and practical AI solutions.
