@@ -1,123 +1,129 @@
-## Hey 👋, I'm Rahul!  
-  
+# Hi, I'm Rahul! 👋
 
-<a href="https://github.com/rahul2333" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://twitter.com/rahul__v" target="_blank">
-<img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/rahul vakulabharanam" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://dev.to/rahul2333" target="_blank">
-<img src=https://img.shields.io/badge/dev.to-%2308090A.svg?&style=for-the-badge&logo=dev.to&logoColor=white alt=devto style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.facebook.com/Rahul Vakulabharanam" target="_blank">
-<img src=https://img.shields.io/badge/facebook-%232E87FB.svg?&style=for-the-badge&logo=facebook&logoColor=white alt=facebook style="margin-bottom: 5px;" />
-</a>
-<a href="https://medium.com/Rahul" target="_blank">
-<img src=https://img.shields.io/badge/medium-%23292929.svg?&style=for-the-badge&logo=medium&logoColor=white alt=medium style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.youtube.com/user/rahulv" target="_blank">
-<img src=https://img.shields.io/badge/youtube-%23EE4831.svg?&style=for-the-badge&logo=youtube&logoColor=white alt=youtube style="margin-bottom: 5px;" />
-</a>  
-  
+### Cloud Solution Architect | Data Engineering | Data & Analytics Platforms | Enterprise AI
 
+**Designing scalable cloud platforms, building reliable data pipelines, and transforming enterprise data into meaningful business insights.**
 
+📍 Hyderabad, India | 16+ Years in Technology
 
-### Glad to see you here!  
+[GitHub](https://github.com/rahul2333) • [LinkedIn](https://linkedin.com/in/rahul-vakulabharanam)
 
-I’m a passionate Cloud Architect (Data & AI)
+---
 
-I specialize in building robust data engineering/data analytics that do all the heavy lifting of data and business can able to decisions quickly. I love designing systems that are light yet powerful, distributed yet synchronized and beautiful yet effective.  
-  
+## 👨‍💻 About Me
 
-<br/>  
+I'm a **Cloud Solution Architect and Data Engineering professional with 16+ years of experience** across cloud architecture, enterprise data engineering, analytics platforms, and application integration.
 
+My professional journey spans hands-on SQL and ETL engineering, distributed data processing, data platform architecture, and cloud-native solution design.
 
-## Rapidfire  
-<table><tr><td valign="top" width="50%">
+I work at the intersection of **Cloud, Data Engineering, Analytics, and AI**, with a focus on building scalable, secure, maintainable, and cost-conscious technology solutions.
 
-- 🔭 I’m currently working on Cloud data analytics project (confidential)  
-  
+My experience includes:
 
-- 🌱 I’m currently learning Generative AI  
-  
+- ☁️ **Cloud Solution Architecture:** Cloud-native applications, GCP infrastructure, enterprise integration, security, high availability and solution design.
+- ⚙️ **Data Engineering:** ETL/ELT pipelines, distributed processing, batch and streaming ingestion, data transformation and orchestration.
+- 📊 **Data Analytics:** Data warehousing, dimensional modelling, semantic layers, business intelligence and governed reporting.
+- 🏗️ **Data Platform Architecture:** BigQuery, Snowflake, dbt, cloud migration, performance optimisation and data governance.
+- 🤖 **AI & GenAI Architecture:** Enterprise conversational analytics, governed retrieval, Gemini, Vertex AI and agentic AI integration patterns.
 
-- ❓ Ask me about anything related to data and related technologies  
-  
+I enjoy solving complex technical problems by combining practical engineering with clear architecture and sound design decisions.
 
-- ⚡ Fun fact: There are nearly as many pieces of digital information as there are stars in the universe  
+---
 
+## 🛠️ Technical Expertise
 
-</td><td valign="top" width="50%">
+| Domain | Technologies & Capabilities |
+|---|---|
+| **Cloud & Infrastructure** | Google Cloud Platform, Cloud Run, Compute Engine, Cloud SQL, Cloud Storage, VPC, Load Balancing |
+| **Data Engineering** | Python, SQL, Apache Beam, Dataflow, Airflow, Cloud Composer, Pub/Sub |
+| **Data Warehousing** | BigQuery, Snowflake, dimensional modelling, SQL optimisation |
+| **Data Transformation** | dbt, SQL, Jinja, ETL/ELT, incremental processing |
+| **Analytics & BI** | Looker, LookML, analytical modelling, KPIs, reporting |
+| **Integration** | REST APIs, PostgreSQL, event-driven integration, data consistency |
+| **AI & GenAI** | Vertex AI, Gemini, RAG, MCP integration architecture, governed retrieval |
+| **Security & Architecture** | IAM, IAP, Cloud Armor, private connectivity, solution design, NFRs |
 
-<div align="center">
-<img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" style="width: 100%" />
-</div>  
+---
 
+## 🚀 Featured Projects
 
-</td></tr></table>  
+A selection of public projects demonstrating cloud architecture, data engineering, analytics, AI integration and engineering practices.
 
-<br/>  
+### 📊 Enterprise Conversational Analytics Platform
 
+[View Repository](https://github.com/rahul2333/enterprise-conversational-analytics-platform)
 
-## Languages and Tools  
-<div align="center">  
-<a href="https://cloud.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/google_cloud-icon.svg" alt="GCP" height="25" /></a>  
-<a href="https://aws.amazon.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="25" /></a>  
-<a href="https://azure.microsoft.com/en-in/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/microsoft_azure-icon.svg" alt="Azure" height="25" /></a>  
-<a href="https://www.postgresql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="25" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="25" /></a>  
-<a href="https://www.terraform.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/terraformio-icon.svg" alt="Terraform" height="25" /></a>  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="25" /></a>  
-<a href="https://www.java.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" alt="Java" height="25" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="25" /></a>  
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="25" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="25" /></a>  
-<a href="https://www.oracle.com/in/index.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/oracle-original.svg" alt="Oracle" height="25" /></a>  
-<a href="https://www.nginx.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nginx-original.svg" alt="Nginx" height="25" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="25" /></a>  
-<a href="https://www.tensorflow.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tensorflow-icon.svg" alt="TensorFlow" height="25" /></a>  
-<a href="https://www.jenkins.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/jenkins-icon.svg" alt="Jenkins" height="25" /></a>  
-<a href="https://kubernetes.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kubernetes-icon.svg" alt="Kubernetes" height="25" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="25" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="25" /></a>  
-<a href="https://graphql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/graphql.png" alt="GraphQL" height="25" /></a>  
-<a href="https://www.tableau.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tableau.svg" alt="Tableau" height="25" /></a>  
-<a href="https://firebase.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/firebase.png" alt="Firebase" height="25" /></a>  
-<a href="https://powerbi.microsoft.com/en-us/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/powerbi.png" alt="Power Bi" height="25" /></a>  
-<a href="https://docs.microsoft.com/en-us/powershell/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/powershell.png" alt="PowerShell" height="25" /></a>  
-</div>  
+A reference implementation for exploring natural-language analytics over governed enterprise datasets.
 
-<br/>  
+**Technical focus:** Python, FastAPI, Gemini, metadata retrieval, SQL validation and optional BigQuery execution.
 
+**Demonstrates:** Analytics architecture, semantic integration, API design and AI-assisted SQL workflows.
 
-## Github Stats  
-<table><tr><td valign="top" width="50%">
+### ⚙️ CrossLend Data Engineering
 
-<img src="https://github-readme-stats.vercel.app/api?username=rahul2333&show_icons=true&count_private=true&hide_border=true" align="left" style="width: 100%" />
+[View Repository](https://github.com/rahul2333/Crosslend-de-data-engineering)
 
-</td><td valign="top" width="50%">
+A data engineering exercise using New York City taxi datasets to demonstrate ingestion, transformation, orchestration and SQL-based analytics.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishavanand&hide_border=true&layout=compact" align="left" style="width: 100%" />
+**Technical focus:** Python, Airflow, MySQL, data pipelines and incremental processing.
 
-</td></tr></table>  
+**Demonstrates:** Data engineering foundations, analytical SQL and orchestration.
 
-<br/>  
+### ☁️ GCP Architecture Diagram Skill
 
-  
+[View Repository](https://github.com/rahul2333/gcp-architecture-diagram-skill)
 
-<br/>  
+A utility for creating editable Google Cloud architecture diagrams from structured specifications.
 
-![Profile views counter](https://komarev.com/ghpvc/?username=rahul2333&&style=flat-square)  
-  
+**Technical focus:** Python, Draw.io, GCP service icons and architecture automation.
 
-<br/>  
+**Demonstrates:** Cloud solution design, architecture documentation and engineering productivity.
 
+### 🔎 Solve IP Knowledge Fabric
 
-<br />
+[View Repository](https://github.com/rahul2333/solve-ip-knowledge-fabric)
 
-----
-<div align="center">Generated using <a href="https://profilinator.rishav.dev/" target="_blank">Github Profilinator</a></div>
+A data-platform reference implementation exploring reliable ingestion, source provenance and evidence-oriented information retrieval.
+
+**Technical focus:** Python, PostgreSQL, ingestion checkpoints, idempotency, data validation and search APIs.
+
+**Demonstrates:** Data platform design, ingestion reliability and retrieval architecture.
+
+### 🛡️ Enterprise RAG Governance Platform
+
+[View Repository](https://github.com/rahul2333/enterprise-rag-governance)
+
+An enterprise AI reference implementation exploring controlled document access, retrieval governance and auditability.
+
+**Technical focus:** Python, FastAPI, React, PostgreSQL, Docker, access controls and retrieval workflows.
+
+**Demonstrates:** Enterprise AI integration, API architecture, governance and security design.
+
+> These are public portfolio projects and reference implementations, not production claims or publicly released versions of confidential employer solutions.
+
+---
+
+## 🧭 Engineering & Architecture Principles
+
+- **Build for scalability:** Design systems that support growth in data volume, users and workloads.
+- **Prioritise reliability:** Account for failure handling, idempotency, recovery and operational requirements.
+- **Keep data trustworthy:** Use strong data validation, governance and consistent business definitions.
+- **Optimise for maintainability:** Prefer reusable components, simple interfaces and observable workflows.
+- **Balance performance and cost:** Evaluate technology decisions against business requirements and operational constraints.
+- **Combine architecture with engineering:** Ground architectural choices in practical implementation considerations.
+
+---
+
+## 🌱 Areas of Interest
+
+Cloud-native platforms • Data Engineering • Data Platform Modernisation • Analytics Engineering • Distributed Systems • Enterprise AI • Developer Productivity
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in discussing cloud architecture, data engineering, analytics platforms, enterprise integration and practical AI solutions.
+
+**[LinkedIn](https://linkedin.com/in/rahul-vakulabharanam) | [GitHub](https://github.com/rahul2333)**
+
+*Thanks for visiting my profile!*
