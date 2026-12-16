@@ -5,7 +5,7 @@
 Designing scalable cloud and data platforms, building reliable
 data pipelines, and enabling governed analytics and enterprise AI.
 
-📍 Hyderabad, India | 16+ Years of Experience
+📍 Hyderabad, India | 17 Years of Experience
 
 **Core Expertise:** Google Cloud (GCP), BigQuery, Snowflake,
 dbt, Python, SQL, Looker, Vertex AI and Enterprise Architecture.
